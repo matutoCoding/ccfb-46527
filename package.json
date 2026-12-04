@@ -1,0 +1,22 @@
+{
+  "name": "aurora-sky-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "漠河极光观测预报与天空预演系统 — TypeScript + WebGPU 自研极光体渲染 + Web Worker 数据处理 + IndexedDB",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 4173",
+    "verify": "tsx scripts/verify-determinism.ts",
+    "smoke": "tsx scripts/smoke-browser.ts"
+  },
+  "devDependencies": {
+    "@webgpu/types": "0.1.54",
+    "puppeteer-core": "23.10.4",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

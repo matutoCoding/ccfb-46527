@@ -1,0 +1,143 @@
+{
+  "url": "http://127.0.0.1:4180/",
+  "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "pages": {},
+  "checks": [
+    {
+      "name": "应用数据初始化完成（Worker + IndexedDB + 种子照片）",
+      "ok": true
+    },
+    {
+      "name": "总览统计卡渲染",
+      "ok": true,
+      "detail": {
+        "count": 12
+      }
+    },
+    {
+      "name": "观测点列表 6 条 + 地图 marker",
+      "ok": true,
+      "detail": {
+        "pointRows": 6,
+        "mapMarkers": 5
+      }
+    },
+    {
+      "name": "Kp 趋势图渲染（1208 柱 + 折线图）",
+      "ok": true,
+      "detail": {
+        "kpBars": 1208,
+        "chartSvgs": 3
+      }
+    },
+    {
+      "name": "天空渲染器启动",
+      "ok": true,
+      "detail": {
+        "mode": "webgpu",
+        "adapter": {}
+      }
+    },
+    {
+      "name": "渲染循环产出 FPS 统计",
+      "ok": true,
+      "detail": {
+        "fps": 51.9,
+        "frameMs": 19.3,
+        "scale": 1,
+        "steps": 64,
+        "width": 765,
+        "height": 765,
+        "tier": "高"
+      }
+    },
+    {
+      "name": "同参数帧哈希两次一致（GPU/2D 可复现）",
+      "ok": true,
+      "detail": {
+        "a": "22333034",
+        "b": "22333034",
+        "bytes": 1442326
+      }
+    },
+    {
+      "name": "性能采样完成且平均 FPS ≥ 30（自动画质下）",
+      "ok": true,
+      "detail": {
+        "durationMs": 4000,
+        "frames": 241,
+        "avgFps": 60.3,
+        "p1Fps": 60.6,
+        "minFrameMs": 0,
+        "maxFrameMs": 16.8,
+        "scale": 1,
+        "steps": 64
+      }
+    },
+    {
+      "name": "行程页 7 张夜卡 + 评分环",
+      "ok": true,
+      "detail": {
+        "nightCards": 7,
+        "rings": 7
+      }
+    },
+    {
+      "name": "历史页 8 条记录 + 对比图",
+      "ok": true,
+      "detail": {
+        "obsCards": 8,
+        "compareImgs": 2
+      }
+    },
+    {
+      "name": "图层开关 8 个且可切换",
+      "ok": true
+    },
+    {
+      "name": "无 WebGPU/WGSL/页面异常",
+      "ok": true,
+      "detail": {
+        "pageErrors": [],
+        "shaderErrors": []
+      }
+    }
+  ],
+  "sky": {
+    "mode": "webgpu",
+    "stats": {
+      "fps": 51.9,
+      "frameMs": 19.3,
+      "scale": 1,
+      "steps": 64,
+      "width": 765,
+      "height": 765,
+      "tier": "高"
+    },
+    "adapter": {},
+    "hashA": "22333034",
+    "hashB": "22333034",
+    "hashC": "22333034",
+    "hashEqual": true,
+    "bytes": 1442326
+  },
+  "benchmark": {
+    "durationMs": 4000,
+    "frames": 241,
+    "avgFps": 60.3,
+    "p1Fps": 60.6,
+    "minFrameMs": 0,
+    "maxFrameMs": 16.8,
+    "scale": 1,
+    "steps": 64
+  },
+  "consoleErrors": [],
+  "consoleAll": [
+    "[warn] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+    "[warn] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+    "[warn] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+    "[warn] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+    "[warn] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127"
+  ],
+  "pageErrors": []
+}
